@@ -64,3 +64,24 @@
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal-on-scroll{opacity:1!important;transform:none!important}
 }
+
+/* Freemium course access model */
+.course-access-summary{display:grid;grid-template-columns:1fr 1.35fr;gap:10px;margin-top:26px}
+.course-access-summary>div{padding:16px 15px;border:1px solid var(--line);background:#0c0c0b;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.course-access-summary .premium-access{border-color:rgba(213,163,41,.58);background:linear-gradient(145deg,rgba(213,163,41,.1),rgba(16,14,10,.7))}
+.course-access-summary small{font-size:8px;letter-spacing:.13em;color:#a89a78;font-weight:700}
+.course-access-summary strong{font:700 29px Manrope;color:#f5f0e5;line-height:1.3}
+.course-access-summary .premium-access strong{color:var(--gold2)}
+.course-access-summary strong small{font:500 9px "DM Sans";letter-spacing:.04em}
+.course-access-summary span{font-size:10px;line-height:1.6;color:var(--muted)}
+.course-info>.coming-soon{align-self:flex-start;margin-top:14px}
+.pricing-note{max-width:900px;margin:22px auto 0!important;padding:16px 20px;border-left:2px solid var(--gold);background:rgba(213,163,41,.045);text-align:left;color:#b9b09c;line-height:1.85!important;font-size:11px!important}
+.card-bottom{flex-wrap:wrap}
+.card-bottom span:first-child{color:#cfc5ad}
+.card-bottom span:last-child{color:var(--gold2)}
+@media(max-width:700px){
+ .course-access-summary{grid-template-columns:1fr 1fr;gap:8px}
+ .course-access-summary>div{padding:13px 11px}
+ .course-access-summary strong{font-size:25px}
+ .course-access-summary span{font-size:9px}
+}

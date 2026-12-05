@@ -27,7 +27,16 @@ The expected project URL is https://joel4dc.github.io/tech-decoded-academy/.
 
 ## Brand and pricing
 
-The website presents the planned product model as a one-time payment of ₹499 per course app, with an ad-free learning experience. Prices and availability are labelled as planned until each app is launched.
+## Learning and monetisation model
+
+- Every learning app is free to download.
+- All video lessons and theory content are free to access.
+- Learners can purchase an optional premium unlock for ₹499 per course (one-time payment).
+- Premium unlocks the course's hands-on modules, practical exercises, projects and advanced assessments.
+- A course completion certificate is issued only after the learner meets the stated completion and assessment requirements.
+- No mandatory recurring subscription; the learning experience is ad-free.
+
+The ₹499 price and app availability are planned until each app is launched. Certificates are academy-issued and are not presented as government-accredited qualifications.
 
 ## Contact
 
